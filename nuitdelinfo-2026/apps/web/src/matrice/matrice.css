@@ -1,0 +1,112 @@
+/* Bug dans la matrice. No animation here on purpose (no flicker). */
+
+.room__stamp {
+  max-width: 40rem;
+  margin: 1.25rem 0 0;
+  padding: 0.35rem 0.8rem;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+/* The closed sixth room: faded look through colour and a dashed border, never
+   through opacity, so the text keeps its AA contrast in every ambience. */
+.room-card--closed {
+  border-style: dashed;
+  background: transparent;
+  color: var(--muted);
+  cursor: default;
+}
+
+.room-card--closed:hover {
+  border-color: var(--line);
+  transform: none;
+}
+
+.room-card--closed::before {
+  opacity: 0.35;
+}
+
+.room-card--closed .room-card__title {
+  color: var(--muted);
+}
+
+.room-card--closed .room-card__meta {
+  color: var(--muted);
+}
+
+/* ---------- Footer controls and report dialog ---------- */
+
+.carnet-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.carnet-footer__button {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid var(--amber);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.carnet-footer__button:hover {
+  border-color: var(--amber);
+}
+
+.carnet-footer a {
+  color: var(--text);
+}
+
+.carnet-dialog {
+  max-width: min(36rem, calc(100vw - 2rem));
+  padding: 1.5rem;
+  border: 1px solid var(--amber);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.carnet-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.carnet-options {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+}
+
+.carnet-option {
+  display: block;
+  padding: 0.4rem 0;
+}
+
+/* ---------- /carnet ---------- */
+
+.carnet-progress {
+  font-weight: 600;
+}
+
+.carnet-message {
+  font-family: var(--font-title);
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem;
+}
+
+.carnet-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}

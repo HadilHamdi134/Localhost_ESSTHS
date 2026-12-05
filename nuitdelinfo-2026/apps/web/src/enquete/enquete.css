@@ -1,0 +1,439 @@
+/* Data Detective: « Pourquoi ce statut ? ». Reads the museum's tokens
+   (styles.css) with fallbacks, so the page keeps its look on its own. */
+
+.enquete {
+  --enq-surface: var(--surface, #211d19);
+  --enq-surface-2: var(--surface-2, #302920);
+  --enq-line: var(--line, #5d4c36);
+  --enq-text: var(--text, #efe8d8);
+  --enq-muted: var(--muted, #c9bfae);
+  --enq-amber: var(--amber, #e8c486);
+  --enq-cyan: var(--cyan, #86d8e4);
+}
+
+/* ---------- Level badge: same shape and size as the museum's badge ---------- */
+
+.evidence-badge {
+  display: inline-block;
+  padding: 0.1rem 0.7rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.evidence-badge::before {
+  display: inline-block;
+  margin-right: 0.4em;
+}
+
+.evidence-badge--documented {
+  color: #8fd9a8;
+}
+.evidence-badge--documented::before {
+  content: '●';
+}
+.evidence-badge--to-confirm {
+  color: #e8c486;
+}
+.evidence-badge--to-confirm::before {
+  content: '◐';
+}
+.evidence-badge--to-check {
+  color: #f2b28c;
+}
+.evidence-badge--to-check::before {
+  content: '▲';
+}
+.evidence-badge--unverified {
+  color: #c9bfae;
+}
+.evidence-badge--unverified::before {
+  content: '?';
+}
+
+/* ---------- Page ---------- */
+
+.enquete {
+  max-width: 62rem;
+  margin: 0 auto;
+}
+
+.enquete__title {
+  font-size: clamp(2rem, 6vw, 3.4rem);
+}
+
+.enquete__lead {
+  max-width: 44rem;
+  color: var(--enq-muted);
+}
+
+.enquete__back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.enquete__status {
+  padding: 1rem 1.25rem;
+  border: 1px dashed var(--enq-line);
+  border-radius: var(--radius, 0.2rem);
+}
+
+.enquete__result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.9rem;
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.enquete__result-label {
+  color: var(--enq-muted);
+}
+
+.enquete__result-text {
+  font-weight: 600;
+}
+
+.enquete__rule {
+  margin: 0;
+  padding-left: 1.4rem;
+}
+
+.enquete__rule li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.3rem;
+}
+
+.enquete__limits {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.enquete__limits li {
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Table: scrolls inside its panel on a narrow screen ---------- */
+
+.enquete-scroll {
+  overflow-x: auto;
+  border: 1px solid var(--enq-line);
+  border-radius: var(--radius, 0.2rem);
+}
+
+.enquete-table {
+  width: 100%;
+  min-width: 46rem;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.enquete-table caption {
+  padding: 0.6rem 0.8rem;
+  color: var(--enq-muted);
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.enquete-table th,
+.enquete-table td {
+  padding: 0.55rem 0.8rem;
+  border-top: 1px solid var(--enq-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.enquete-table thead th {
+  color: var(--enq-amber);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.enquete-table tbody th {
+  font-weight: 600;
+}
+
+/* A changed row is marked by text (the tag) and a bar, not by colour only. */
+.enquete-table tr.is-changed {
+  background: var(--enq-surface-2);
+}
+
+.enquete-table tr.is-changed th {
+  border-left: 4px solid var(--enq-amber);
+}
+
+.enquete-tag {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 0 0.6rem;
+  border: 1px dashed var(--enq-amber);
+  border-radius: 999px;
+  color: var(--enq-amber);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.enquete-contribution__mark {
+  margin-right: 0.35em;
+}
+
+/* ---------- Scenarios ---------- */
+
+.enquete__scenarios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.enquete__scenario-button {
+  min-height: 3rem;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid var(--enq-amber);
+  border-radius: var(--radius, 0.2rem);
+  background: transparent;
+  color: var(--enq-amber);
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.enquete__scenario-button:hover {
+  background: rgba(232, 196, 134, 0.12);
+}
+
+/* Pressed = filled and marked with a check, not colour only. */
+.enquete__scenario-button[aria-pressed='true'] {
+  background: var(--enq-amber);
+  color: #10100f;
+}
+
+.enquete__scenario-button[aria-pressed='true']::before {
+  content: '✓ ';
+}
+
+.enquete__copy-note {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.2rem 0.8rem;
+  border: 1px dashed var(--enq-cyan);
+  border-radius: 999px;
+  color: var(--enq-cyan);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.enquete__cards {
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.enquete__card {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--enq-line);
+  border-radius: var(--radius, 0.2rem);
+  background: var(--enq-surface-2);
+}
+
+.enquete__card-title {
+  margin: 0 0 0.5rem;
+  color: var(--enq-muted);
+  font-family: var(--font-body, system-ui, sans-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.enquete__card-sentence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.7rem;
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.enquete__verdict {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.enquete__correction {
+  margin: 0;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid var(--enq-amber);
+  background: var(--enq-surface-2);
+}
+
+@media (min-width: 40rem) {
+  .enquete__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- Decision form ---------- */
+
+.enquete-form__for {
+  margin: 0 0 1rem;
+  font-weight: 600;
+}
+
+.enquete-form__choices {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: 0;
+}
+
+.enquete-form__choices legend {
+  padding: 0;
+  margin-bottom: 0.5rem;
+  color: var(--enq-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.enquete-form__choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin-bottom: 0.6rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--enq-line);
+  border-radius: var(--radius, 0.2rem);
+  cursor: pointer;
+}
+
+.enquete-form__choice:has(input:checked) {
+  border-color: var(--enq-amber);
+  background: var(--enq-surface-2);
+}
+
+.enquete-form__choice input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.2rem;
+  accent-color: var(--enq-amber);
+}
+
+.enquete-form__label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.enquete-form__textarea {
+  display: block;
+  width: 100%;
+  min-height: 6rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--enq-line);
+  border-radius: var(--radius, 0.2rem);
+  background: var(--ink, #10100f);
+  color: var(--enq-text);
+  font: inherit;
+  resize: vertical;
+}
+
+.enquete-form__help {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+  margin: 0.4rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.enquete-form__warning {
+  color: var(--enq-amber);
+  font-weight: 600;
+}
+
+.enquete-form__counter {
+  color: var(--enq-muted);
+}
+
+.enquete-form__counter.is-over {
+  color: #f2b28c;
+  font-weight: 600;
+}
+
+.enquete-form .button:disabled {
+  cursor: not-allowed;
+}
+
+.enquete-form__message {
+  min-height: 1.6em;
+  margin: 0.8rem 0 0;
+  font-weight: 600;
+}
+
+.enquete-form__message.is-error {
+  color: #f2b28c;
+}
+
+/* ---------- Journal ---------- */
+
+.enquete__journal-note {
+  color: var(--enq-muted);
+}
+
+.enquete-journal {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.enquete-journal__item {
+  margin-bottom: 1rem;
+  padding: 0.8rem 1rem;
+  border-left: 4px solid var(--enq-line);
+  background: var(--enq-surface-2);
+}
+
+.enquete-journal__head,
+.enquete-journal__reason,
+.enquete-journal__result {
+  margin: 0 0 0.3rem;
+}
+
+.enquete-journal__head {
+  color: var(--enq-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.enquete-journal__reason {
+  overflow-wrap: anywhere;
+}
+
+.enquete-journal__result {
+  color: var(--enq-muted);
+  font-size: 0.95rem;
+}
+
+/* The « Pourquoi ce statut ? » link on the exhibit page. */
+.sources__why {
+  margin: 1rem 0 0;
+  font-weight: 600;
+}
+
+@media (prefers-contrast: more) {
+  .enquete-table th,
+  .enquete-table td,
+  .enquete__card {
+    border-color: currentColor;
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "fiable": [
+    {
+      "text": "Le 9 janvier 2007, Steve Jobs a présenté le premier iPhone lors de la Macworld à San Francisco.",
+      "kind": "fact",
+      "toCheck": [
+        "Date de la présentation (9 janvier 2007) – vérifier via le communiqué de presse Apple du 9/01/2007",
+        "Présence de Steve Jobs comme présentateur – vérifier via le programme officiel de Macworld 2007 ou vidéos de l'événement",
+        "Lieu de l'événement (San Francisco) – vérifier via le site de Macworld 2007 ou articles de presse de l'époque"
+      ]
+    }
+  ],
+  "trompeur": [
+    {
+      "text": "Des scientifiques ont prouvé que 100 % des gens qui regardent leur téléphone le soir perdent la mémoire.",
+      "kind": "fact",
+      "toCheck": [
+        "Nom(s) des chercheurs et institution(s) ayant mené l'étude",
+        "Titre, revue scientifique et date de publication du résultat",
+        "Taille de l'échantillon, méthode de mesure de la mémoire et critères d'exposition au téléphone"
+      ]
+    },
+    {
+      "text": "Ils ne veulent pas que vous le sachiez.",
+      "kind": "opinion",
+      "toCheck": [
+        "Déclarations publiques ou communications des chercheurs concernant la diffusion des résultats",
+        "Analyse des motivations possibles dans des interviews ou articles de presse",
+        "Éventuels conflits d'intérêts ou pressions institutionnelles mentionnés dans des rapports"
+      ]
+    },
+    {
+      "text": "Le texte sera supprimé.",
+      "kind": "forecast",
+      "toCheck": [
+        "Politiques de modération du site ou plateforme où le texte est publié",
+        "Historique de suppression de contenus similaires (dates et raisons)",
+        "Annonces officielles ou notifications indiquant une suppression prévue"
+      ]
+    }
+  ],
+  "incertain": [
+    {
+      "text": "Une étude a été publiée en 2023 par l'Université de Lyon",
+      "kind": "fact",
+      "toCheck": [
+        "Titre de l'étude et auteurs",
+        "Date de publication officielle",
+        "Institution de l'Université de Lyon ayant mené l'étude"
+      ]
+    },
+    {
+      "text": "40 % des étudiants utilisent une IA pour réviser",
+      "kind": "fact",
+      "toCheck": [
+        "Méthodologie de l'enquête (échantillon, taille)",
+        "Source du pourcentage dans l'étude",
+        "Année et contexte des données collectées"
+      ]
+    }
+  ],
+  "futur": [
+    {
+      "text": "Des chercheurs vont mettre au point une interface cerveau‑machine d'ici 2041.",
+      "kind": "forecast",
+      "toCheck": [
+        "Programme de recherche annoncé par le CNRS ou le NIH avec échéance 2041",
+        "Déclarations publiques de chercheurs en neurotechnologie en 2023‑2024",
+        "Feuille de route technologique de l'UE ou de l'ESA pour les interfaces cerveau‑machine"
+      ]
+    },
+    {
+      "text": "Cette interface permettra à des personnes paralysées d'écrire 60 mots par minute.",
+      "kind": "forecast",
+      "toCheck": [
+        "Études de performance prévues dans les publications de 2025 sur la vitesse de saisie via BCI",
+        "Objectifs de vitesse de saisie fixés par le projet Neuralink ou d'autres entreprises en 2024",
+        "Comparaison avec les vitesses de saisie actuelles des BCI (ex. 20 wpm)"
+      ]
+    },
+    {
+      "text": "Les premiers implants ont été testés sur l'humain en 2024.",
+      "kind": "fact",
+      "toCheck": [
+        "Article de presse ou revue scientifique décrivant un essai clinique d'implants cérébraux en 2024",
+        "Enregistrement de l'essai clinique sur clinicaltrials.gov avec date de début 2024",
+        "Déclaration officielle d'une entreprise (ex. Neuralink) sur le premier test humain en 2024"
+      ]
+    },
+    {
+      "text": "Ces implants sont des implants cerveau‑machine.",
+      "kind": "fact",
+      "toCheck": [
+        "Description technique de l'implant dans la publication de 2024",
+        "Classification de l'appareil comme dispositif médical de type 'brain‑machine interface' par la FDA ou l'EMA en 2024",
+        "Brevet déposé en 2023 pour un implant BCI"
+      ]
+    }
+  ]
+}

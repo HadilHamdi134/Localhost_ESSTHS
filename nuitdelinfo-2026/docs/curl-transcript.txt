@@ -1,0 +1,451 @@
+curl-moi ça · deployed check
+Date    : 2026-12-04T02:24:24.797Z
+Site    : https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run
+Client  : curl 8.22.0 (x86_64-w64-mingw32) libcurl/8.22.0 Schannel zlib/1.3.2 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.5 libssh2/1.11.1 WinLDAP
+Limits  : status 200, under 10 s, no HTML tag, 80 columns (exceptions: a bare URL line, a complete curl command alone on its line)
+Bodies below are shown without ANSI colour codes.
+
+================================================================================
+$ curl -sL --max-time 10 https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run
+HTTP 200 · 0.945 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+                      ___________________________________
+                     /                                   \
+                    /   LE MUSÉE DES MÉMOIRES DU FUTUR    \
+                   /_______________________________________\
+                     ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║
+                     ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║
+                     ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║  ┃  ║
+                   ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+                      Archives de l’humanité · 2006 — 2046
+
+  En tapant quelques mots dans le prompt d'une IA obscure, nous avons été
+  envoyés en 2046. Nous en sommes revenus avec des souvenirs du futur.
+  Ce musée les partage pour inspirer celles et ceux qui bâtiront ce futur.
+
+  Sujet 2026 : le musée des réussites de l'Humanité (2006–2046). Un musée
+  ouvert à toutes et tous : même sans navigateur, depuis un simple terminal.
+
+              Vos souvenirs du futur s'effacent. Le temps presse.
+
+  PLAN DU MUSÉE
+  ┌───────────┬───────────┬───────────┬───────────┬───────────┐
+  │ Numérique │   Santé   │  Climat   │  Espace   │  Société  │
+  └─────┬─────┴─────┬─────┴─────┬─────┴─────┬─────┴─────┬─────┘
+        └───────────┴─────── Entrée ────────┴───────────┘
+
+── Commandes ───────────────────────────────────────────────────────────────────
+  # Le plan du musée : les 5 salles
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salles
+  # La visite guidée, étape par étape
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/visite
+  # Vérifier un souvenir (il apparaît ensuite au registre)
+  curl -s -d "texte=Le premier iPhone sort en 2007." https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/verifier
+  # Le registre des souvenirs en attente
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/registre
+  # Toutes les commandes et astuces
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/aide
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salles
+HTTP 200 · 0.354 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+  PLAN DU MUSÉE · 5 salles, 5 fils du temps
+  ═════════════════════════════════════════
+
+  ┌─────┬───────────────┬───────────────┬────────────┐
+  │ N°  │ Salle         │ Période       │ Œuvres     │
+  ├─────┼───────────────┼───────────────┼────────────┤
+  │ 1   │ Numérique     │ 2006 → 2046   │ 5 œuvres   │
+  │ 2   │ Santé         │ 2020          │ 1 œuvre    │
+  │ 3   │ Climat        │ 2015          │ 1 œuvre    │
+  │ 4   │ Espace        │ 2021          │ 1 œuvre    │
+  │ 5   │ Société       │ 2038          │ 1 œuvre    │
+  └─────┴───────────────┴───────────────┴────────────┘
+
+  Chaque salle est un fil du temps : une œuvre vient d'une autre et mène à la
+  suivante, de 2006 jusqu'à 2046.
+
+── Commandes ───────────────────────────────────────────────────────────────────
+  # Entrer dans une salle (numerique, sante, climat, espace, societe)
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salle/numerique
+  # Commencer la visite guidée
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/visite
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salle/numerique
+HTTP 200 · 0.274 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+  SALLE NUMÉRIQUE · 2006 → 2046 · 5 œuvres
+  ════════════════════════════════════════
+  Du nuage aux machines qui parlent, jusqu'à une mémoire que l'on partage.
+
+  ●────────────────●────────────┃───────────○─────────────────○
+  2006           2016           2026           2036        2046
+
+  2006  ●  Le nuage s’ouvre à tous                             [ Documenté ]
+        │
+  2017  ●  Apprendre à prêter attention                        [ Documenté ]
+        │
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2026, aujourd'hui ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  2026  ●  Le prompt qui nous a envoyés ailleurs             [ Non vérifié ]
+        ┆
+  2034  ○  L’interface qui disparaît                             [ Projeté ]
+        ┆
+  2046  ○  La mémoire partagée                                   [ Fiction ]
+
+  ● l'histoire, nette   ○ souvenir du futur, qui s'efface (texte estompé)
+
+── Commandes ───────────────────────────────────────────────────────────────────
+  # Suivre le fil depuis le début
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/le-nuage
+  # Salle suivante : Santé
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salle/sante
+  # Retour au plan du musée
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salles
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/le-nuage
+HTTP 200 · 0.299 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+  Étape 1 / 9 de la visite   [■■■■□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□]
+
+  ╭─ Œuvre ────────────────────────────────────────────────────────────────────╮
+  │ Salle Numérique · 2006                                                     │
+  │ LE NUAGE S’OUVRE À TOUS                                                    │
+  │                                                                            │
+  │ [ Documenté ]  Origine : équipe engagée                                    │
+  │                                                                            │
+  │ En 2006, la puissance de calcul devient un service qu’on loue à la minute. │
+  │ Sans machine à acheter, une idée posée sur un clavier peut soudain         │
+  │ atteindre le monde entier. C’est le premier maillon du fil : tout ce qui   │
+  │ suit a besoin de ce nuage.                                                 │
+  ╰────────────────────────────────────────────────────────────────────────────╯
+
+  SOURCES
+  • Amazon Web Services (Wikipédia, en anglais)
+    https://en.wikipedia.org/wiki/Amazon_Web_Services
+    consultée le 3 décembre 2026
+
+── Commandes ───────────────────────────────────────────────────────────────────
+  Début du fil du temps
+  Où ça mène → : Apprendre à prêter attention (2017)
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/attention
+  # Toute la salle
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salle/numerique
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/visite
+HTTP 200 · 0.311 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+  VISITE GUIDÉE · 9 étapes, 5 salles
+  ══════════════════════════════════
+
+  ┌ Salle Numérique
+  │  1. 2006  Le nuage s’ouvre à tous
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/le-nuage
+  │  2. 2017  Apprendre à prêter attention
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/attention
+  │  3. 2026  Le prompt qui nous a envoyés ailleurs
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/le-prompt
+  │  4. 2034  L’interface qui disparaît
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/interface-invisible
+  │  5. 2046  La mémoire partagée
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/memoire-partagee
+  ┌ Salle Santé
+  │  6. 2020  Les vaccins à ARN messager
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/arn-messager
+  ┌ Salle Climat
+  │  7. 2015  L’accord de Paris
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/accord-de-paris
+  ┌ Salle Espace
+  │  8. 2021  Un nouvel œil dans le ciel
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/regard-webb
+  ┌ Salle Société
+  │  9. 2038  Le jardin des voisins
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/jardin-des-voisins
+  └ Fin de la visite
+
+── Commandes ───────────────────────────────────────────────────────────────────
+  # Commencer à la première étape
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/le-nuage
+
+================================================================================
+$ curl -s --data-urlencode "texte=Selon une etude de 2023, 40 pour cent des etudiants utilisent une IA." https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/verifier
+HTTP 200 · 0.337 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+LE VÉRIFICATEUR · Musée des Mémoires du Futur
+=============================================
+Mode : passé (détecté)
+Niveau de preuve : moyen (1 points)
+Statut : Non vérifié
+Sources citées : 0 (non contrôlées)
+
+Règles déclenchées
+  [+1] E2  Une source est nommée (IA), sans lien pour la consulter.
+
+Ce qui aiderait
+  - Un lien vers une source primaire (article, rapport, données).
+  - Une date précise.
+
+Ce que nous n'avons pas pu vérifier
+  - Nous n'ouvrons pas les liens : nous ne savons pas s'ils existent ni ce
+    qu'ils disent.
+  - Nous ne connaissons que les œuvres du musée, pas le reste du monde.
+
+Mode passé (détecté). Niveau de preuve moyen (1 points, 1 règles). Points forts
+: Une source est nommée (IA), sans lien pour la consulter. Points faibles :
+aucun.
+
+Un niveau de preuve faible ne veut pas dire faux : cela veut dire que le texte
+ne donne pas de quoi le vérifier.
+Un niveau élevé ne veut pas dire vrai : nous n'ouvrons pas les liens.
+Évaluation fondée sur des règles, pas une probabilité de vérité.
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/registre
+HTTP 200 · 0.389 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+LE VÉRIFICATEUR · Registre
+==========================
+Registre temporaire (non conservé au redémarrage).
+En attente, les plus récentes d'abord (1, max 50).
+Séparé des œuvres du musée : aucun lien vers /expo.
+
+2026-12-04T02:24:28.172Z · passé · moyen · Non vérifié · curl · 1 fois
+  Règles : E2
+  « Selon une etude de 2023, 40 pour cent des etudiants utilisent une IA. »
+
+Effacement administrateur : DELETE /api/registre avec ADMIN_TOKEN.
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/methode
+HTTP 200 · 0.280 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+LE VÉRIFICATEUR · Comment marche le Vérificateur ?
+==================================================
+Deux modes : passé (niveau de preuve) et futur (plausibilité). Le mode se
+détecte par phrase : une année après 2026 = futur, quelle que soit la
+conjugaison ; sans année, seuls les marqueurs de futur comptent. Le conditionnel
+(-rait) n'est pas un marqueur.
+
+Règles et points
+  - M1 [both] Futur si une phrase a une année après 2026 ou un marqueur de
+    futur, et aucune année avant 2020.
+  - M2 [both] Passé (non vérifié) si une année avant 2020 et une phrase au futur
+    coexistent.
+  - M3 [both] Passé par défaut ; sans aucune date, nous le disons.
+  - E1 [past] Chaque domaine indépendant cité : +2, max +4.
+  - E2 [past] Source nommée sans lien : +1, max +2.
+  - E3 [past] Date précise (jour + mois + année, ou mois + année) : +1.
+  - W1 [past] Mots absolus (toujours, jamais, 100 %, prouvé…) : −1, max −2.
+  - W2 [both] Ton sensationnel (!!!, majuscules, choc…) : −2.
+  - W3 [both] Source vague (des experts, on dit…), sans source nommée : −1.
+  - W4 [past] Chiffre sans origine dans sa phrase : −1, max −2.
+  - F2 [future] Mécanisme expliqué (grâce à, parce que…) : +1.
+  - F3 [future] Projection nommée (rapport, prévision, scénario) : +1.
+  - F4 [future] Étape d'aujourd'hui (année 2020–2026) : +1.
+  - F8 [future] Chaque domaine indépendant cité : +1, max +2.
+  - F5 [future] Certitude sur l'avenir (sera forcément, 100 %…) : −2.
+  - F6 [future] Saut invraisemblable (immortalité, téléportation…) : −2.
+  - F7 [future] Année après 2046, l'horizon du musée : −1.
+  - C3 [both] Pourcentage supérieur à 100 : information seulement, 0 point.
+  - I2 [both] Opinion (je pense, il faut…) : information seulement, 0 point.
+
+Seuils
+Passé : faible ≤ 0 points, moyen 1 à 3 points, élevé ≥ 4 points.
+Futur : faible ≤ 0 points, moyen 1 à 2 points, élevé ≥ 3 points.
+
+Assistance IA
+Modèle : openai/gpt-oss-120b.
+Appels par analyse : 1 sur le web, 0 en curl.
+  - Le texte que vous collez sera envoyé à Groq pour l'analyse IA (sauf exemples
+    et curl). N'y mettez pas d'informations personnelles.
+  - Une requête à Groq par analyse web en JSON : aucune en curl, aucune pour les
+    4 exemples (cache).
+  - L'assistance IA est séparée : elle propose des affirmations à vérifier, et
+    les règles ne la relisent jamais.
+  - Le registre ne gardera qu'un extrait de 120 caractères, e-mails et
+    téléphones masqués, jamais le texte complet.
+  - Le registre est consultable sur /registre (web et curl), séparé des œuvres
+    du musée : il ne mène jamais vers /expo.
+  - Le registre sera effacé après le 11 décembre 2026.
+  - Les 4 exemples de démonstration ne sortent jamais du serveur et ne sont
+    jamais enregistrés.
+
+En curl
+  $ curl --data-urlencode "texte=..."
+    https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/verifier [--data
+    "mode=passe|futur"]
+
+Limites connues
+  - Extraction par expressions régulières : la négation et l'ironie lui
+    échappent (« ce n'est pas prouvé » déclenche quand même W1).
+  - Nous n'ouvrons jamais les liens cités : deux liens ajoutés suffisent à faire
+    monter le niveau.
+  - Les marqueurs de futur en -ra / -ront peuvent se tromper : notre liste
+    d'exceptions est incomplète.
+  - Nous ne connaissons que les œuvres du musée : la comparaison avec les œuvres
+    (C2, F1) arrive à une tâche suivante.
+  - Le registre est en mémoire : il est perdu au redémarrage et limité à une
+    instance.
+  - L'assistance IA ne dit jamais si un texte est vrai ou faux, et un délai de 6
+    s peut la rendre indisponible.
+
+Un niveau de preuve faible ne veut pas dire faux : cela veut dire que le texte
+ne donne pas de quoi le vérifier.
+Un niveau élevé ne veut pas dire vrai : nous n'ouvrons pas les liens.
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/aide
+HTTP 200 · 0.433 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+  COMMANDES ET ASTUCES
+  ════════════════════
+  Sujet 2026 : le musée des réussites de l'Humanité (2006–2046). Un musée
+  ouvert à toutes et tous : même sans navigateur, depuis un simple terminal.
+
+  LA VISITE EN 2 COMMANDES
+  D'abord la liste des étapes, puis la première œuvre. À chaque écran, suivez
+  « Où ça mène → » : c'est la visite guidée, sans quitter le terminal.
+
+  VÉRIFIER UN SOUVENIR
+  Donnez une phrase d'au moins 20 caractères : Le Vérificateur donne un niveau
+  de preuve, jamais une vérité. Pour un texte long, ou avec & ou +, utilisez
+  --data-urlencode. Ajoutez -d mode=futur pour forcer le mode futur (ou
+  mode=passe).
+  Ensuite, relisez le registre dans le terminal, puis ouvrez
+  https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/registre dans un
+  navigateur : le même souvenir y est.
+
+  ASTUCES
+  ?nocolor=1 à la fin d'une adresse enlève toutes les couleurs. NO_COLOR est
+  une variable de votre terminal : curl ne l'envoie jamais au serveur, d'où
+  ?nocolor=1.
+  Sous Windows, utilisez curl.exe (pas l'alias curl de PowerShell). Sous
+  Windows, si les accents s'affichent mal : chcp 65001, ou utilisez Windows
+  Terminal.
+  Ajoutez ?format=texte à une adresse pour voir un écran texte dans un
+  navigateur.
+
+  DATA DETECTIVE
+  Essayez dans un navigateur : Un nouvel œil dans le ciel → Pourquoi ce statut
+  ?
+  https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/regard-webb/enquete
+
+── Commandes ───────────────────────────────────────────────────────────────────
+  # L'accueil : l'histoire, le plan, les commandes
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/
+  # Le plan du musée
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salles
+  # Une salle : son fil du temps (Numérique)
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salle/numerique
+  # Une œuvre, puis suivez « Où ça mène → »
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/le-nuage
+  # La visite guidée, étape par étape
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/visite
+  # Vérifier un souvenir
+  curl -s -d "texte=Le premier iPhone sort en 2007." https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/verifier
+  # Vérifier un long texte (gère & et +)
+  curl -s --data-urlencode "texte=Selon une etude de 2023, 40 pour cent des etudiants utilisent une IA." https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/verifier
+  # Forcer le mode futur
+  curl -s -d "texte=En 2040, les villes produiront leur energie." -d mode=futur https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/verifier
+  # Le registre des souvenirs en attente
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/registre
+  # Comment ça marche : la méthode
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/methode
+  # Le plan du musée, sans couleurs
+  curl -s "https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salles?nocolor=1"
+  # Essayez : Un nouvel œil dans le ciel → Pourquoi ce statut ?
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/regard-webb/enquete
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/regard-webb/enquete
+HTTP 200 · 0.280 s · text/plain; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+  ENQUÊTE · UN NOUVEL ŒIL DANS LE CIEL (2021)
+  ═══════════════════════════════════════════
+  Peut-on faire confiance à ce statut ? Voici les preuves, la règle et trois
+  anomalies rejouées sur une copie des données.
+
+  INDICE DE PREUVE : 2 sites distincts → [ Documenté ]
+
+  LA RÈGLE
+  1. Une source compte si son adresse est valide et si sa date de consultation
+     est enregistrée.
+  2. Plusieurs pages d'un même site comptent pour un seul site
+     (fr.wikipedia.org et en.wikipedia.org → wikipedia.org).
+  3. Si les sources retenues donnent des années différentes pour le même
+     événement, le résultat est « À vérifier ».
+  4. Sinon : 2 sites distincts ou plus → « Documenté » ; 1 → « À confirmer » ;
+     0 → « Non vérifié ».
+
+  LES SOURCES (données réelles du musée)
+  1. Télescope spatial James Webb (Wikipédia, en anglais)
+     wikipedia.org · consultée le 03/12/2026 · lancement : 2021 · compte
+  2. James Webb Space Telescope (NASA)
+     nasa.gov · consultée le 03/12/2026 · lancement : 2021 · compte
+
+  LIMITES
+  • Deux sites différents ne garantissent pas deux enquêtes indépendantes :
+    nous comptons des sites, pas des origines.
+  • Documenté signifie : respecte la règle déclarée du musée, pas « prouvé
+    vrai ».
+  • Seule cette œuvre a été auditée pour l'instant.
+
+── Rejouer une anomalie (copie : les vraies données ne changent pas) ───────────
+
+  DOUBLON · la même encyclopédie citée deux fois
+  + Télescope spatial James-Webb (Wikipédia, en français) · wikipedia.org
+  Initial (comptage naïf)      3 sources citées         → Documenté
+  Après correction (règle 2)   2 sites distincts        → Documenté
+  Correction proposée : Compter Wikipédia une seule fois : 3 sources citées, 2
+  sites distincts.
+
+  MANQUANTE · date de consultation manquante
+  ~ James Webb Space Telescope (NASA) · date de consultation supprimée
+  Initial (comptage naïf)      2 sources citées         → Documenté
+  Après correction (règle 1)   1 site distinct          → À confirmer
+  Correction proposée : Écarter la source tant que sa date de consultation
+  n'est pas enregistrée.
+
+  INCOHÉRENTE · une année mal saisie
+  ~ James Webb Space Telescope (NASA) · année mal saisie
+  Initial (comptage naïf)      2 sources citées         → Documenté
+  Après correction (règle 3)   lancement : 2021 ≠ 2022  → À vérifier
+  Correction proposée : Corriger l'année : 2021 (lancement). 2022 correspond
+  aux premières images, un autre événement.
+
+  JOURNAL DES DÉCISIONS (5 dernières, conservées jusqu'au prochain
+  redéploiement)
+  Aucune décision pour l'instant.
+
+── Commandes ───────────────────────────────────────────────────────────────────
+  # Revenir à l'œuvre
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/regard-webb
+  # Toutes les commandes
+  curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/aide
+
+================================================================================
+$ curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/api/enquete/regard-webb
+HTTP 200 · 0.316 s · application/json; charset=utf-8 · OK
+--------------------------------------------------------------------------------
+{"exhibit":{"id":"regard-webb","title":"Un nouvel œil dans le ciel","year":2021,"status":"documented"},"rule":["Une source compte si son adresse est valide et si sa date de consultation est enregistrée.","Plusieurs pages d'un même site comptent pour un seul site (fr.wikipedia.org et en.wikipedia.org → wikipedia.org).","Si les sources retenues donnent des années différentes pour le même événement, le résultat est « À vérifier ».","Sinon : 2 sites distincts ou plus → « Documenté » ; 1 → « À confirmer » ; 0 → « Non vérifié »."],"limits":["Deux sites différents ne garantissent pas deux enquêtes indépendantes : nous comptons des sites, pas des origines.","Documenté signifie : respecte la règle déclarée du musée, pas « prouvé vrai ».","Seule cette œuvre a été auditée pour l'instant."],"rows":[{"n":1,"label":"Télescope spatial James Webb (Wikipédia, en anglais)","url":"https://en.wikipedia.org/wiki/James_Webb_Space_Telescope","domain":"wikipedia.org","checkedAt":"2026-12-03","event":"lancement","year":2021,"counted":true,"note":"compte","change":null},{"n":2,"label":"James Webb Space Telescope (NASA)","url":"https://science.nasa.gov/mission/webb/","domain":"nasa.gov","checkedAt":"2026-12-03","event":"lancement","year":2021,"counted":true,"note":"compte","change":null}],"result":{"citedRows":2,"validRows":2,"countedDomains":2,"domains":["wikipedia.org","nasa.gov"],"yearsByEvent":{"lancement":[2021]},"level":"documented","label":"Documenté","sentence":"2 sites distincts → Documenté"},"scenarios":[{"id":"doublon","title":"Doublon","anomaly":"La même encyclopédie citée deux fois","rows":[{"n":1,"label":"Télescope spatial James Webb (Wikipédia, en anglais)","url":"https://en.wikipedia.org/wiki/James_Webb_Space_Telescope","domain":"wikipedia.org","checkedAt":"2026-12-03","event":"lancement","year":2021,"counted":true,"note":"compte","change":null},{"n":2,"label":"James Webb Space Telescope (NASA)","url":"https://science.nasa.gov/mission/webb/","domain":"nasa.gov","checkedAt":"2026-12-03","event":"lancement","year":2021,"counted":true,"note":"compte","change":null},{"n":3,"label":"Télescope spatial James-Webb (Wikipédia, en français)","url":"https://fr.wikipedia.org/wiki/T%C3%A9lescope_spatial_James-Webb","domain":"wikipedia.org","checkedAt":"2026-12-03","event":"lancement","year":2021,"counted":false,"note":"même site que la source n°1","change":"ajoutée"}],"initial":{"citedRows":3,"validRows":3,"countedDomains":3,"domains":[],"yearsByEvent":{},"level":"documented","label":"Documenté","sentence":"3 sources citées → Documenté"},"corrected":{"citedRows":3,"validRows":3,"countedDomains":2,"domains":["wikipedia.org","nasa.gov"],"yearsByEvent":{"lancement":[2021]},"level":"documented","label":"Documenté","sentence":"2 sites distincts → Documenté"},"rule":2,"correction":"Compter Wikipédia une seule fois : 3 sources citées, 2 sites distincts."},{"id":"manquante","title":"Manquante","anomaly":"Date de consultation manquante","rows":[{"n":1,"label":"Télescope spatial James Webb (Wikipédia, en anglais)","url":"https://en.wikipedia.org/wiki/James_Webb_Space_Telescope","domain":"wikipedia.org","checkedAt":"2026-12-03","event":"lancement","year":2021,"counted":true,"note":"compte","change":null},{"n":2,"label":"James Webb Space Telescope (NASA)","url":"https://science.nasa.gov/mission/webb/","domain":"nasa.gov","checkedAt":null,"event":"lancement","year":2021,"counted":false,"note":"date de consultation manquante","change":"date de consultation supprimée"}],"initial":{"citedRows":2,"validRows":2,"countedDomains":2,"domains":[],"yearsByEvent":{},"level":"documented","label":"Documenté","sentence":"2 sources citées → Documenté"},"corrected":{"citedRows":2,"validRows":1,"countedDomains":1,"domains":["wikipedia.org"],"yearsByEvent":{"lancement":[2021]},"level":"to-confirm","label":"À confirmer","sentence":"1 site distinct → À confirmer"},"rule":1,"correction":"Écarter la source tant que sa date de consultation n'est pas enregistrée."},{"id":"incoherente","title":"Incohérente","anomaly":"Une année mal saisie","rows":[{"n":1,"label":"Télescope spatial James Webb (Wikipédia, en anglais)","url":"https://en.wikipedia.org/wiki/James_Webb_Space_Telescope","domain":"wikipedia.org","checkedAt":"2026-12-03","event":"lancement","year":2021,"counted":true,"note":"compte","change":null},{"n":2,"label":"James Webb Space Telescope (NASA)","url":"https://science.nasa.gov/mission/webb/","domain":"nasa.gov","checkedAt":"2026-12-03","event":"lancement","year":2022,"counted":true,"note":"compte","change":"année mal saisie"}],"initial":{"citedRows":2,"validRows":2,"countedDomains":2,"domains":[],"yearsByEvent":{},"level":"documented","label":"Documenté","sentence":"2 sources citées → Documenté"},"corrected":{"citedRows":2,"validRows":2,"countedDomains":2,"domains":["wikipedia.org","nasa.gov"],"yearsByEvent":{"lancement":[2021,2022]},"level":"to-check","label":"À vérifier","sentence":"lancement : 2021 ≠ 2022 → À vérifier"},"rule":3,"correction":"Corriger l'année : 2021 (lancement). 2022 correspond aux premières images, un autre événement."}]}
+
+================================================================================
+SUMMARY
+OK    curl -sL --max-time 10 https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salles
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/salle/numerique
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/le-nuage
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/visite
+OK    curl -s --data-urlencode "texte=Selon une etude de 2023, 40 pour cent des etudiants utilisent une IA." https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/verifier
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/registre
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/methode
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/aide
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/expo/regard-webb/enquete
+OK    curl -s https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run/api/enquete/regard-webb
+
+All 11 commands OK.
+
+Houssem : vider le registre avant le jury (le POST /verifier y a ajouté une entrée réelle).
