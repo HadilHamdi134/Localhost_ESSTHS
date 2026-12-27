@@ -86,7 +86,7 @@ node scripts/curl-check.mjs https://p01--nuitdelinfo-2026--886fv9fqy9qm.code.run
 node scripts/curl-check.mjs http://localhost:3000   # après npm run build && npm start
 ```
 
-Attention : le `POST /verifier` ajoute une vraie entrée au registre public, à
+Attention : le 'POST /verifier' ajoute une vraie entrée au registre public, à
 vider avant le jury. Le script n'enregistre jamais de décision Data Detective.
 
 ## Data Detective : peut-on faire confiance à ce statut ?
